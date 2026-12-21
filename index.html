@@ -3,9 +3,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <!-- Main Styles-->
+    <link rel="stylesheet" href="style.css">
+
+
+    <title>Sideline Society</title>
 </head> 
 <body>
-    
+   <header class="bar">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="logo" href="#">SIDELINE <span>SOCIETY</span></a>
+    <div class="menu" id="menu">
+      <input type="search" placeholder="Search" aria-label="Search">
+      <ul>
+        <li><a href="#" aria-current="page">HOME</a></li>
+        <li><a href="#">BLOG</a></li>
+        <li><a href="#">ABOUT</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="panel">
+    <h1>UNDERDOGS RISE: SEASON RECAP</h1>
+    <p>How unexpected contenders shook up the league standings</p>
+    <a class="btn" href="#">READ RECAP</a>
+  </div>
+</section>
+
+<main class="wrap layout">
+  <section class="stories">
+    <h2>TOP STORIES</h2>
+    <div class="cards">
+      <article class="card"><img src="images/track.jpg" alt="Runner crossing a finish line">
+        <div><small>COLLEGE SPORTS</small><h3>Championship Preview: Who’s Next?</h3><p>John Karies · Jan 16, 2024</p><a href="#">READ ARTICLE</a></div></article>
+      <article class="card"><img src="images/soccer.jpg" alt="Two soccer players contesting the ball">
+        <div><small>ANALYSIS</small><h3>Rising Stars to Watch This Season</h3><p>Jody Voorce · Jan 16, 2024</p><a href="#">READ ARTICLE</a></div></article>
+      <article class="card"><img src="images/football.jpg" alt="Football player raising his arms">
+        <div><small>FEATURE</small><h3>The Mental Game: Recovery &amp; Grit</h3><p>Jody Nance · Jan 17, 2024</p><a href="#">READ ARTICLE</a></div></article>
+    </div>
+  </section>
+
+<section class="spotlight">
+    <h2>ATHLETE SPOTLIGHT</h2>
+    <article>
+      <img src="images/athlete.jpg" alt="Victor Wembanyama in a San Antonio jersey">
+      <div>
+        <h3>2023 NBA draft prospect Victor Wembanyama: How to watch, latest stats, schedule and news</h3>
+        <p>The 19-year-old that LeBron James dubbed “a generational talent” captivated basketball fans during a two-game exhibition showcase in October against Scoot Henderson’s G League Ignite. After he returned to Paris, Wembanyama won the 2022-23 scoring title in the LNB Pro A, leading French club Metropolitans 92 to a playoff berth.</p>
+        <p>Sideline Society has you covered with the latest Wembanyama stats, schedule and updates on the most anticipated draft prospect since James.</p>
+      </div>
+    </article>
+  </section>
+
+    <aside class="poll">
+    <h2>FAN POLL &amp; ENGAGEMENT</h2>
+    <form onsubmit="event.preventDefault(); this.querySelector('output').textContent = 'Thanks for voting!'">
+      <fieldset>
+        <legend>WHO WILL TAKE THE TITLE THIS YEAR?</legend>
+        <label><input type="radio" name="team" required><span>The Wildcats</span><b>42%</b><progress max="100" value="42"></progress></label>
+        <label><input type="radio" name="team"><span>The Bulldogs</span><b>38%</b><progress max="100" value="38"></progress></label>
+        <label><input type="radio" name="team"><span>Dark Horse Underdogs</span><b>20%</b><progress max="100" value="20"></progress></label>
+      </fieldset>
+      <button class="btn">VOTE</button>
+      <output></output>
+    </form>
+    <div class="comments">
+      <h3>COMMENTS:</h3>
+      <p><strong>Bryan Aguha</strong><br>Can’t wait for Friday!<br><small>1 Like · Reply</small></p>
+      <p><strong>Yan786</strong><br>Wildcats all the way<br><small>1 Like · Reply</small></p>
+    </div>
+  </aside>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <nav aria-label="Legal"><a href="#">PRIVACY POLICY</a><a href="#">TERMS AND CONDITIONS</a><a href="#">CONTACT</a></nav>
+    <p>© 2026 SIDELINE SOCIETY</p>
+    <div class="social">FOLLOW US:<nav aria-label="Social"><a href="#" aria-label="Facebook" class="social-facebook">f</a><a href="#" aria-label="Instagram" class="social-instagram">ig</a><a href="#" aria-label="TikTok" class="social-tiktok">♪</a></nav></div>
+  </div>
+</footer>
+
 </body>
 </html>
