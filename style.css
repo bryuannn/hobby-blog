@@ -1,8 +1,3 @@
-*, *::before, *::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
 root {
   --navy: #0D1B2A;
   --orange: #FF7A00;
@@ -16,6 +11,12 @@ root {
   --xl: 48px;
   --xxl: 64px;
   --heading: Montserrat, Arial, sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body { font: 400 14px/1.5 Inter, Arial, sans-serif; color: var(--navy); background: var(--white); }
