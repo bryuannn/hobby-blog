@@ -40,7 +40,7 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 .menu a { display: block; padding: var(--xs) var(--m); border-radius: var(--m); }
 .menu [aria-current] { background: var(--orange); }
 
-/*yung sa hero section*/
+/*yung sa underdogs section under the nav*/
 .hero { display: grid; min-height: 304px; background: linear-gradient(90deg, transparent 45%, var(--navy) 80%), url("images/okc.webp") left center / cover; }
 .panel { justify-self: end; align-self: end; display: flex; flex-direction: column; align-items: flex-end; gap: var(--xs); max-width: 720px; padding: var(--m) var(--xl); color: var(--white); text-align: right; }
 .btn { display: inline-block; padding: var(--xs) var(--m); border: 0; border-radius: var(--xs); background: var(--orange); color: var(--white); cursor: pointer; }
